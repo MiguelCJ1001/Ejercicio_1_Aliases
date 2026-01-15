@@ -1,0 +1,10 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: TeamOperators
+  Id: g=770a3305a00fbaae1dc69ec2dc1ddee9
+  Type: GroupType
+- Name: TeamMaintenance
+  Id: g=e0bbff5c0c19ba507551819455d828ae
+  Type: GroupType

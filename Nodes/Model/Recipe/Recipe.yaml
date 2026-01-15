@@ -1,0 +1,16 @@
+Name: Recipe
+Id: g=4ec8f3ecc2d243d0770016b94f53274c
+Type: FolderType
+Children:
+- Name: Ingredient 01
+  Id: g=696916499e8531bfc0b4d345654f2caa
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Ingredient 02
+  Id: g=a141fa6473fbccca41b65c33fe06bdf8
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Ingredient 03
+  Id: g=fcef388b2ba4a534fc274b868cefb5e2
+  Type: BaseDataVariableType
+  DataType: Int32
